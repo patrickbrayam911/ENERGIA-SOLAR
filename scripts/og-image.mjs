@@ -1,11 +1,11 @@
 /**
  * Gera public/og-image.jpg (1200×630, print do Hero) e public/apple-touch-icon.png (180×180, do favicon).
- * Uso: npm run build && npm run preview → node scripts/og-image.mjs  (outra porta: URL=http://localhost:4330/energia-solar/)
+ * Uso: npm run build && npm run preview → node scripts/og-image.mjs  (outra porta: URL=http://localhost:4330/ENERGIA-SOLAR/)
  */
 import { chromium } from 'playwright-core';
 import { readFile } from 'node:fs/promises';
 
-const BASE = process.env.URL ?? 'http://localhost:4321/energia-solar/';
+const BASE = process.env.URL ?? 'http://localhost:4321/ENERGIA-SOLAR/';
 const browser = await chromium.launch({ channel: 'chrome' });
 
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });

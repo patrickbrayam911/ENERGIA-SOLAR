@@ -6,7 +6,7 @@ Landing page de energia solar para uma marca **fictícia**, feita como projeto d
 O conceito: **rolar a página é viver um dia de sol**. O céu começa no amanhecer do Hero, passa pela
 manhã, pelo meio-dia e pela tarde, e termina na noite do CTA final, com a casa acesa pelas baterias.
 
-**Ver online:** https://patrickbrayam911.github.io/energia-solar/
+**Ver online:** https://patrickbrayam911.github.io/ENERGIA-SOLAR/
 
 | Como funciona | Benefícios |
 |---|---|
@@ -56,7 +56,7 @@ desses títulos vai de 8,3:1 a 10,9:1.
 
 ```bash
 npm install
-npm run dev            # http://localhost:4321/energia-solar/
+npm run dev            # http://localhost:4321/ENERGIA-SOLAR/
 npm test               # testes do simulador
 npm run build          # astro check + build estático em dist/
 npm run preview        # serve o build

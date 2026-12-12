@@ -197,7 +197,7 @@ Tipografia: **Sora** (títulos) + **Inter** (texto), via Fontsource (self-hosted
 // astro.config.mjs
 export default defineConfig({
   site: 'https://patrickbrayam911.github.io',
-  base: '/energia-solar',          // nome do repositório
+  base: '/ENERGIA-SOLAR',          // nome do repositório
   output: 'static',
 });
 ```

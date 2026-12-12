@@ -4,12 +4,12 @@
  *  - falha se houver erro de JS, rolagem horizontal, imagem quebrada, camada placeholder
  *    ou se o simulador não mostrar o resultado padrão.
  * Uso: npm run build && npm run preview  →  npm run test:visual
- *      (outra porta: URL=http://localhost:4330/energia-solar/ npm run test:visual)
+ *      (outra porta: URL=http://localhost:4330/ENERGIA-SOLAR/ npm run test:visual)
  */
 import { chromium } from 'playwright-core';
 import { mkdir } from 'node:fs/promises';
 
-const BASE = process.env.URL ?? 'http://localhost:4321/energia-solar/';
+const BASE = process.env.URL ?? 'http://localhost:4321/ENERGIA-SOLAR/';
 const WIDTHS = [
   [1440, 900],
   [1024, 768],

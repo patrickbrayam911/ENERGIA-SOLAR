@@ -5,7 +5,7 @@ export function joinBase(base: string, path = ''): string {
 
 /**
  * Monta um link interno respeitando o `base` do GitHub Pages.
- * url('#simulador') → '/energia-solar/#simulador'
+ * url('#simulador') → '/ENERGIA-SOLAR/#simulador'
  */
 export function url(path = ''): string {
   return joinBase(import.meta.env.BASE_URL, path);

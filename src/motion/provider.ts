@@ -14,7 +14,7 @@ function scrollToHash(hash: string) {
   return true;
 }
 
-/** Links internos (`/energia-solar/#secao`) rolam até a seção sem recarregar. */
+/** Links internos (`/ENERGIA-SOLAR/#secao`) rolam até a seção sem recarregar. */
 function handleAnchors() {
   document.addEventListener('click', (event) => {
     const link = (event.target as Element).closest<HTMLAnchorElement>('a[href*="#"]');

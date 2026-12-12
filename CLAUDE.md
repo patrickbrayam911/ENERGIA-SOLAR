@@ -7,10 +7,10 @@ Conceito: o scroll é **"um dia de sol"** — amanhecer no Hero até a noite no 
 ## 📍 Status — onde paramos
 
 **✅ Projeto concluído (05/12/2026).** Todas as fases do `docs/ROADMAP.md` feitas; site publicado.
-- **Site:** https://patrickbrayam911.github.io/energia-solar/ · **Repo:** https://github.com/patrickbrayam911/energia-solar
-  (remote `origin`; o nome do repo define o `base` `/energia-solar`; a pasta local continua `site-paralax`).
+- **Site:** https://patrickbrayam911.github.io/ENERGIA-SOLAR/ · **Repo:** https://github.com/patrickbrayam911/ENERGIA-SOLAR
+  (remote `origin`; o nome do repo define o `base` `/ENERGIA-SOLAR`; a pasta local continua `site-paralax`).
 - **Deploy automático a cada push na `main`** (`deploy.yml`: testes → build → Pages). Antes de dar push em mudança
-  visual, mostrar ao usuário no localhost (`npm run dev` → http://localhost:4321/energia-solar/).
+  visual, mostrar ao usuário no localhost (`npm run dev` → http://localhost:4321/ENERGIA-SOLAR/).
 - **Único item em aberto:** o usuário conferir 60 fps no próprio navegador (headless sem GPU mediu ~46 fps).
 - **Qualidade:** Lighthouse mobile 96/96/100/100, desktop 100/95/100/100 (perf/a11y/práticas/SEO). A11y < 100 só por
   falso positivo de contraste (céu fixo fora da árvore do texto; contraste real 8,3–10,9:1 — ver ARCHITECTURE §4).
@@ -50,7 +50,7 @@ _Se o projeto voltar a mudar: atualize esta seção e os checkboxes de `docs/ROA
 - Camadas de imagem em **render 3D suave**, recortadas em PNG (sem WebGL) · céu e sol em CSS · sem CMS · sem backend
 - Contato **só por WhatsApp** (`wa.me`), número fictício `5500000000000`
 - Simulador em **TS puro** (sem React/Preact)
-- `base: '/energia-solar'` · saída estática
+- `base: '/ENERGIA-SOLAR'` · saída estática
 
 ## Regras do projeto
 

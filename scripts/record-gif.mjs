@@ -1,7 +1,7 @@
 /**
  * Grava docs/screenshots/scroll.gif: a página inteira rolando, do amanhecer à noite.
  * Quadro a quadro (rolagem em passos iguais + print), montado com ffmpeg (paleta otimizada).
- * Uso: node scripts/record-gif.mjs   (outro endereço: URL=http://localhost:4321/energia-solar/)
+ * Uso: node scripts/record-gif.mjs   (outro endereço: URL=http://localhost:4321/ENERGIA-SOLAR/)
  * Requer ffmpeg no PATH.
  */
 import { chromium } from 'playwright-core';
@@ -10,7 +10,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-const BASE = process.env.URL ?? 'https://patrickbrayam911.github.io/energia-solar/';
+const BASE = process.env.URL ?? 'https://patrickbrayam911.github.io/ENERGIA-SOLAR/';
 const OUT = 'docs/screenshots/scroll.gif';
 const [W, H] = [1280, 720];
 const FPS = 15;

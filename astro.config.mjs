@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 // GitHub Pages: o `base` é o nome do repositório.
 export default defineConfig({
   site: 'https://patrickbrayam911.github.io',
-  base: '/energia-solar',
+  base: '/ENERGIA-SOLAR',
   output: 'static',
   trailingSlash: 'ignore',
   vite: {
